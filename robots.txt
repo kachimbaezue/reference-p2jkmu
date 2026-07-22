@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kachimbaezue.github.io/reference-p2jkmu/sitemap.xml
